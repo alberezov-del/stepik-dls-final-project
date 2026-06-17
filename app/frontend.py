@@ -60,6 +60,7 @@ if api_ready:
         model_key = st.selectbox(
             "Model",
             options=list(model_titles),
+            index=list(model_titles).index("accurate") if "accurate" in model_titles else 0,
             format_func=lambda key: model_titles[key],
         )
         confidence = st.slider("Confidence", min_value=0.05, max_value=0.95, value=0.25, step=0.05)
