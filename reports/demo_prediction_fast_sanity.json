@@ -1,0 +1,10 @@
+{
+  "model_key": "fast",
+  "model_title": "Fast YOLO",
+  "weights": "/home/alexander/projects/stepik-dls-final-project/models/fast.pt",
+  "trained_checkpoint_found": true,
+  "confidence": 0.25,
+  "detections": [],
+  "input_image": "data/samples/collesfracture_wikimedia.jpg",
+  "annotated_image": "reports/demo_prediction_fast_sanity.png"
+}

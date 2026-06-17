@@ -1,0 +1,30 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.env
+src/*.egg-info/
+
+# Local data and model artifacts
+data/raw/
+data/interim/
+data/bone-fracture/*
+!data/bone-fracture/
+!data/bone-fracture/data.yaml
+runs/
+logs/
+*.pt
+models/*.pt
+models/*.onnx
+models/*.engine
+
+# Submission/build artifacts
+dist/
+*.zip
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/

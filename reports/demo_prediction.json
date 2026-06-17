@@ -1,0 +1,77 @@
+{
+  "model_key": "accurate",
+  "model_title": "Accurate YOLO",
+  "weights": "/home/alexander/projects/stepik-dls-final-project/models/accurate.pt",
+  "trained_checkpoint_found": true,
+  "confidence": 0.25,
+  "detections": [
+    {
+      "class_id": 8,
+      "class_name": "text",
+      "confidence": 0.8457650542259216,
+      "xyxy": [
+        895.6107177734375,
+        0.0,
+        960.031494140625,
+        86.69029235839844
+      ]
+    },
+    {
+      "class_id": 4,
+      "class_name": "metal",
+      "confidence": 0.8229972720146179,
+      "xyxy": [
+        1260.0213623046875,
+        755.47509765625,
+        1544.1466064453125,
+        910.80224609375
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "fracture",
+      "confidence": 0.8221643567085266,
+      "xyxy": [
+        319.5438537597656,
+        815.0570678710938,
+        624.5447998046875,
+        964.8844604492188
+      ]
+    },
+    {
+      "class_id": 4,
+      "class_name": "metal",
+      "confidence": 0.7922431826591492,
+      "xyxy": [
+        665.3191528320312,
+        831.21923828125,
+        873.32177734375,
+        1006.9500732421875
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "fracture",
+      "confidence": 0.7536194920539856,
+      "xyxy": [
+        993.36572265625,
+        730.5040283203125,
+        1226.238037109375,
+        893.1007080078125
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_name": "fracture",
+      "confidence": 0.6457393765449524,
+      "xyxy": [
+        125.39676666259766,
+        667.358642578125,
+        219.0540008544922,
+        746.1533813476562
+      ]
+    }
+  ],
+  "input_image": "data/samples/collesfracture_wikimedia.jpg",
+  "annotated_image": "reports/demo_prediction.png"
+}
